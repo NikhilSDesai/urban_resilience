@@ -1,6 +1,6 @@
 # Resilience Investment Atlas
 
-Proof of concept, Climate Resilience Institute x Aretian.
+Proof of concept, Climate Resilience Institute x Aretian. https://nikhilsdesai.github.io/urban_resilience/
 
 A map of Miami-Dade that answers one question: where does a dollar of climate
 adaptation return the most? Each hexagonal cell (about 0.1 km²) gets an expected
